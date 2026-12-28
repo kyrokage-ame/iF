@@ -1,0 +1,687 @@
+# iF 100+100 test sites (2026-12-26)
+# 今後もこのサイトでテストする。判定は技術的な合格だけでなく目視・操作・ログ・内部比較まで行う。
+version: 1
+created: "2026-12-26"
+real_sites:
+  - index: 0
+    name: "Google"
+    url: "https://www.google.com/"
+  - index: 1
+    name: "Google検索"
+    url: "https://www.google.com/search?q=zig+language"
+  - index: 2
+    name: "YouTube"
+    url: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+  - index: 3
+    name: "YouTubeトップ"
+    url: "https://www.youtube.com/"
+  - index: 4
+    name: "GitHub"
+    url: "https://github.com/ziglang/zig"
+  - index: 5
+    name: "GitHubトップ"
+    url: "https://github.com/"
+  - index: 6
+    name: "Wikipedia日本語"
+    url: "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6"
+  - index: 7
+    name: "Wikipedia英語"
+    url: "https://en.wikipedia.org/wiki/Web_browser"
+  - index: 8
+    name: "Amazon.co.jp"
+    url: "https://www.amazon.co.jp/"
+  - index: 9
+    name: "楽天市場"
+    url: "https://www.rakuten.co.jp/"
+  - index: 10
+    name: "Yahoo!JAPAN"
+    url: "https://www.yahoo.co.jp/"
+  - index: 11
+    name: "Yahooニュース"
+    url: "https://news.yahoo.co.jp/"
+  - index: 12
+    name: "NHK"
+    url: "https://www.nhk.or.jp/"
+  - index: 13
+    name: "朝日新聞"
+    url: "https://www.asahi.com/"
+  - index: 14
+    name: "日経"
+    url: "https://www.nikkei.com/"
+  - index: 15
+    name: "読売新聞"
+    url: "https://www.yomiuri.co.jp/"
+  - index: 16
+    name: "X"
+    url: "https://x.com/"
+  - index: 17
+    name: "Instagram"
+    url: "https://www.instagram.com/"
+  - index: 18
+    name: "Facebook"
+    url: "https://www.facebook.com/"
+  - index: 19
+    name: "Reddit"
+    url: "https://www.reddit.com/"
+  - index: 20
+    name: "StackOverflow"
+    url: "https://stackoverflow.com/questions"
+  - index: 21
+    name: "Qiita"
+    url: "https://qiita.com/"
+  - index: 22
+    name: "Zenn"
+    url: "https://zenn.dev/"
+  - index: 23
+    name: "note"
+    url: "https://note.com/"
+  - index: 24
+    name: "はてな"
+    url: "https://www.hatena.ne.jp/"
+  - index: 25
+    name: "ニコニコ動画"
+    url: "https://www.nicovideo.jp/"
+  - index: 26
+    name: "pixiv"
+    url: "https://www.pixiv.net/"
+  - index: 27
+    name: "BOOTH"
+    url: "https://booth.pm/ja"
+  - index: 28
+    name: "メルカリ"
+    url: "https://jp.mercari.com/"
+  - index: 29
+    name: "ヤフオク"
+    url: "https://auctions.yahoo.co.jp/"
+  - index: 30
+    name: "食べログ"
+    url: "https://tabelog.com/"
+  - index: 31
+    name: "ぐるなび"
+    url: "https://www.gnavi.co.jp/"
+  - index: 32
+    name: "じゃらん"
+    url: "https://www.jalan.net/"
+  - index: 33
+    name: "Booking.com"
+    url: "https://www.booking.com/index.ja.html"
+  - index: 34
+    name: "Airbnb"
+    url: "https://www.airbnb.jp/"
+  - index: 35
+    name: "GoogleMaps"
+    url: "https://www.google.com/maps"
+  - index: 36
+    name: "OpenStreetMap"
+    url: "https://www.openstreetmap.org/"
+  - index: 37
+    name: "気象庁"
+    url: "https://www.jma.go.jp/jma/index.html"
+  - index: 38
+    name: "tenki.jp"
+    url: "https://tenki.jp/"
+  - index: 39
+    name: "ウェザーニュース"
+    url: "https://weathernews.jp/"
+  - index: 40
+    name: "乗り換え案内"
+    url: "https://world.jorudan.co.jp/mln/ja/"
+  - index: 41
+    name: "NAVITIME"
+    url: "https://www.navitime.co.jp/"
+  - index: 42
+    name: "Apple日本"
+    url: "https://www.apple.com/jp/"
+  - index: 43
+    name: "Microsoft日本"
+    url: "https://www.microsoft.com/ja-jp"
+  - index: 44
+    name: "Mozilla"
+    url: "https://www.mozilla.org/ja/"
+  - index: 45
+    name: "MDN"
+    url: "https://developer.mozilla.org/ja/docs/Web/HTML"
+  - index: 46
+    name: "W3C"
+    url: "https://www.w3.org/"
+  - index: 47
+    name: "WHATWG"
+    url: "https://html.spec.whatwg.org/multipage/"
+  - index: 48
+    name: "Zig公式"
+    url: "https://ziglang.org/"
+  - index: 49
+    name: "Rust公式"
+    url: "https://www.rust-lang.org/ja"
+  - index: 50
+    name: "Python公式"
+    url: "https://www.python.org/"
+  - index: 51
+    name: "Node.js"
+    url: "https://nodejs.org/ja"
+  - index: 52
+    name: "npm"
+    url: "https://www.npmjs.com/package/react"
+  - index: 53
+    name: "crates.io"
+    url: "https://crates.io/"
+  - index: 54
+    name: "DockerHub"
+    url: "https://hub.docker.com/"
+  - index: 55
+    name: "GitLab"
+    url: "https://about.gitlab.com/"
+  - index: 56
+    name: "Codeberg"
+    url: "https://codeberg.org/explore/repos"
+  - index: 57
+    name: "HackerNews"
+    url: "https://news.ycombinator.com/"
+  - index: 58
+    name: "Lobsters"
+    url: "https://lobste.rs/"
+  - index: 59
+    name: "DEV"
+    url: "https://dev.to/"
+  - index: 60
+    name: "Medium"
+    url: "https://medium.com/"
+  - index: 61
+    name: "Substack"
+    url: "https://substack.com/"
+  - index: 62
+    name: "BBC"
+    url: "https://www.bbc.com/news"
+  - index: 63
+    name: "CNN"
+    url: "https://edition.cnn.com/"
+  - index: 64
+    name: "NYTimes"
+    url: "https://www.nytimes.com/"
+  - index: 65
+    name: "Guardian"
+    url: "https://www.theguardian.com/international"
+  - index: 66
+    name: "Netflix日本"
+    url: "https://www.netflix.com/jp/"
+  - index: 67
+    name: "Disney+"
+    url: "https://www.disneyplus.com/ja-jp"
+  - index: 68
+    name: "Spotify"
+    url: "https://open.spotify.com/"
+  - index: 69
+    name: "AppleMusic"
+    url: "https://music.apple.com/jp/browse"
+  - index: 70
+    name: "Twitch"
+    url: "https://www.twitch.tv/"
+  - index: 71
+    name: "Vimeo"
+    url: "https://vimeo.com/"
+  - index: 72
+    name: "Wikipedia検索"
+    url: "https://ja.wikipedia.org/w/index.php?search=%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6"
+  - index: 73
+    name: "DuckDuckGo"
+    url: "https://duckduckgo.com/?q=zig"
+  - index: 74
+    name: "Bing"
+    url: "https://www.bing.com/search?q=zig"
+  - index: 75
+    name: "Brave検索"
+    url: "https://search.brave.com/search?q=zig"
+  - index: 76
+    name: "Startpage"
+    url: "https://www.startpage.com/"
+  - index: 77
+    name: "ChatGPT"
+    url: "https://chatgpt.com/"
+  - index: 78
+    name: "Claude"
+    url: "https://claude.ai/"
+  - index: 79
+    name: "Gemini"
+    url: "https://gemini.google.com/"
+  - index: 80
+    name: "Perplexity"
+    url: "https://www.perplexity.ai/"
+  - index: 81
+    name: "DeepL"
+    url: "https://www.deepl.com/ja/translator"
+  - index: 82
+    name: "Google翻訳"
+    url: "https://translate.google.co.jp/?sl=en&tl=ja&text=hello"
+  - index: 83
+    name: "Gmail"
+    url: "https://mail.google.com/"
+  - index: 84
+    name: "GoogleDrive"
+    url: "https://drive.google.com/"
+  - index: 85
+    name: "GoogleDocs"
+    url: "https://docs.google.com/"
+  - index: 86
+    name: "Notion"
+    url: "https://www.notion.so/"
+  - index: 87
+    name: "Figma"
+    url: "https://www.figma.com/"
+  - index: 88
+    name: "Canva"
+    url: "https://www.canva.com/ja_jp/"
+  - index: 89
+    name: "Slack"
+    url: "https://slack.com/intl/ja-jp"
+  - index: 90
+    name: "Discord"
+    url: "https://discord.com/"
+  - index: 91
+    name: "Zoom"
+    url: "https://zoom.us/ja"
+  - index: 92
+    name: "LINE"
+    url: "https://line.me/ja/"
+  - index: 93
+    name: "任天堂"
+    url: "https://www.nintendo.com/jp/"
+  - index: 94
+    name: "PlayStation"
+    url: "https://www.playstation.com/ja-jp/"
+  - index: 95
+    name: "Steam"
+    url: "https://store.steampowered.com/?l=japanese"
+  - index: 96
+    name: "EpicGames"
+    url: "https://store.epicgames.com/ja/"
+  - index: 97
+    name: "FANZA"
+    url: "https://www.dmm.co.jp/"
+  - index: 98
+    name: "DLsite"
+    url: "https://www.dlsite.com/home/"
+  - index: 99
+    name: "アニメイト"
+    url: "https://www.animate-onlineshop.jp/"
+function_sites:
+  - index: 0
+    name: "button-click"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f00-button-click.html"
+  - index: 1
+    name: "input-value"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f01-input-value.html"
+  - index: 2
+    name: "form-submit"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f02-form-submit.html"
+  - index: 3
+    name: "select-radio"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f03-select-radio.html"
+  - index: 4
+    name: "textarea-contenteditable"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f04-textarea-contenteditable.html"
+  - index: 5
+    name: "clipboard-api"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f05-clipboard-api.html"
+  - index: 6
+    name: "localstorage"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f06-localstorage.html"
+  - index: 7
+    name: "sessionstorage-cookie"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f07-sessionstorage-cookie.html"
+  - index: 8
+    name: "indexeddb"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f08-indexeddb.html"
+  - index: 9
+    name: "canvas2d"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f09-canvas2d.html"
+  - index: 10
+    name: "webgl"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f10-webgl.html"
+  - index: 11
+    name: "webgl2"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f11-webgl2.html"
+  - index: 12
+    name: "webgpu"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f12-webgpu.html"
+  - index: 13
+    name: "wasm"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f13-wasm.html"
+  - index: 14
+    name: "video-element"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f14-video-element.html"
+  - index: 15
+    name: "audio-webaudio"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f15-audio-webaudio.html"
+  - index: 16
+    name: "pdf-embed"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f16-pdf-embed.html"
+  - index: 17
+    name: "iframe-srcdoc"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f17-iframe-srcdoc.html"
+  - index: 18
+    name: "shadow-dom"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f18-shadow-dom.html"
+  - index: 19
+    name: "custom-element"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f19-custom-element.html"
+  - index: 20
+    name: "mutation-observer"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f20-mutation-observer.html"
+  - index: 21
+    name: "intersection-observer"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f21-intersection-observer.html"
+  - index: 22
+    name: "resize-observer"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f22-resize-observer.html"
+  - index: 23
+    name: "css-grid"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f23-css-grid.html"
+  - index: 24
+    name: "css-flex"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f24-css-flex.html"
+  - index: 25
+    name: "css-transform-animation"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f25-css-transform-animation.html"
+  - index: 26
+    name: "css-variables-calc"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f26-css-variables-calc.html"
+  - index: 27
+    name: "css-has-container"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f27-css-has-container.html"
+  - index: 28
+    name: "media-query-dark"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f28-media-query-dark.html"
+  - index: 29
+    name: "sticky-fixed-overflow"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f29-sticky-fixed-overflow.html"
+  - index: 30
+    name: "table-layout"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f30-table-layout.html"
+  - index: 31
+    name: "svg-inline"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f31-svg-inline.html"
+  - index: 32
+    name: "img-datauri-formats"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f32-img-datauri-formats.html"
+  - index: 33
+    name: "details-dialog"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f33-details-dialog.html"
+  - index: 34
+    name: "drag-drop-pointer"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f34-drag-drop-pointer.html"
+  - index: 35
+    name: "keyboard-focus"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f35-keyboard-focus.html"
+  - index: 36
+    name: "history-hash"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f36-history-hash.html"
+  - index: 37
+    name: "url-searchparams"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f37-url-searchparams.html"
+  - index: 38
+    name: "blob-download"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f38-blob-download.html"
+  - index: 39
+    name: "file-input"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f39-file-input.html"
+  - index: 40
+    name: "fullscreen-api"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f40-fullscreen-api.html"
+  - index: 41
+    name: "notification-geo"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f41-notification-geo.html"
+  - index: 42
+    name: "getusermedia"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f42-getusermedia.html"
+  - index: 43
+    name: "service-worker"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f43-service-worker.html"
+  - index: 44
+    name: "web-worker"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f44-web-worker.html"
+  - index: 45
+    name: "fetch-xhr"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f45-fetch-xhr.html"
+  - index: 46
+    name: "websocket"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f46-websocket.html"
+  - index: 47
+    name: "promise-async"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f47-promise-async.html"
+  - index: 48
+    name: "modules-import"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f48-modules-import.html"
+  - index: 49
+    name: "bigint-atomics"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f49-bigint-atomics.html"
+  - index: 50
+    name: "intl-japanese"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f50-intl-japanese.html"
+  - index: 51
+    name: "text-japanese-emoji"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f51-text-japanese-emoji.html"
+  - index: 52
+    name: "rtl-vertical"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f52-rtl-vertical.html"
+  - index: 53
+    name: "gradient-shadow-radius"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f53-gradient-shadow-radius.html"
+  - index: 54
+    name: "scroll-snap"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f54-scroll-snap.html"
+  - index: 55
+    name: "position-absolute-zindex"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f55-position-absolute-zindex.html"
+  - index: 56
+    name: "list-marker-counter"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f56-list-marker-counter.html"
+  - index: 57
+    name: "pseudo-hover-focus"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f57-pseudo-hover-focus.html"
+  - index: 58
+    name: "font-face"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f58-font-face.html"
+  - index: 59
+    name: "print-css"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f59-print-css.html"
+  - index: 60
+    name: "login-form-local"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f60-login-form-local.html"
+  - index: 61
+    name: "search-form-local"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f61-search-form-local.html"
+  - index: 62
+    name: "tabs-menu-local"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f62-tabs-menu-local.html"
+  - index: 63
+    name: "captcha-widget-local"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f63-captcha-widget-local.html"
+  - index: 64
+    name: "extension-api"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f64-extension-api.html"
+  - index: 65
+    name: "dom-large-list"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f65-dom-large-list.html"
+  - index: 66
+    name: "dom-deep-nest"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f66-dom-deep-nest.html"
+  - index: 67
+    name: "event-bubbling-delegation"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f67-event-bubbling-delegation.html"
+  - index: 68
+    name: "timers-raf"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f68-timers-raf.html"
+  - index: 69
+    name: "crypto-subtle"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f69-crypto-subtle.html"
+  - index: 70
+    name: "performance-api"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f70-performance-api.html"
+  - index: 71
+    name: "matchmedia-resize"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f71-matchmedia-resize.html"
+  - index: 72
+    name: "selection-range"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f72-selection-range.html"
+  - index: 73
+    name: "error-handling"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f73-error-handling.html"
+  - index: 74
+    name: "json-regex-unicode"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f74-json-regex-unicode.html"
+  - index: 75
+    name: "date-time-inputs"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f75-date-time-inputs.html"
+  - index: 76
+    name: "picture-srcset"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f76-picture-srcset.html"
+  - index: 77
+    name: "anchor-scroll-target"
+    url: "/home/hatch/workspace/goals/iphone-7/hidden_files/2026-12-22-amethyst-migration/score-work/cont1/harness-100x100/func/f77-anchor-scroll-target.html"
+  - index: 78
+    name: "example.com"
+    url: "https://example.com/"
+  - index: 79
+    name: "httpbin-html"
+    url: "https://httpbin.org/html"
+  - index: 80
+    name: "httpbin-form"
+    url: "https://httpbin.org/forms/post"
+  - index: 81
+    name: "the-internet-login"
+    url: "https://the-internet.herokuapp.com/login"
+  - index: 82
+    name: "the-internet-checkboxes"
+    url: "https://the-internet.herokuapp.com/checkboxes"
+  - index: 83
+    name: "the-internet-dropdown"
+    url: "https://the-internet.herokuapp.com/dropdown"
+  - index: 84
+    name: "the-internet-upload"
+    url: "https://the-internet.herokuapp.com/upload"
+  - index: 85
+    name: "the-internet-download"
+    url: "https://the-internet.herokuapp.com/download"
+  - index: 86
+    name: "the-internet-dynamic"
+    url: "https://the-internet.herokuapp.com/dynamic_loading/1"
+  - index: 87
+    name: "the-internet-infinite"
+    url: "https://the-internet.herokuapp.com/infinite_scroll"
+  - index: 88
+    name: "the-internet-dragdrop"
+    url: "https://the-internet.herokuapp.com/drag_and_drop"
+  - index: 89
+    name: "the-internet-hovers"
+    url: "https://the-internet.herokuapp.com/hovers"
+  - index: 90
+    name: "the-internet-alerts"
+    url: "https://the-internet.herokuapp.com/javascript_alerts"
+  - index: 91
+    name: "the-internet-frames"
+    url: "https://the-internet.herokuapp.com/nested_frames"
+  - index: 92
+    name: "the-internet-tables"
+    url: "https://the-internet.herokuapp.com/tables"
+  - index: 93
+    name: "reCAPTCHA-demo"
+    url: "https://www.google.com/recaptcha/api2/demo"
+  - index: 94
+    name: "hCaptcha-demo"
+    url: "https://accounts.hcaptcha.com/demo"
+  - index: 95
+    name: "Turnstile-demo"
+    url: "https://demo.turnstile.workers.dev/"
+  - index: 96
+    name: "pdf.js-demo"
+    url: "https://mozilla.github.io/pdf.js/web/viewer.html"
+  - index: 97
+    name: "WebGL-samples"
+    url: "https://webglsamples.org/aquarium/aquarium.html"
+  - index: 98
+    name: "three.js-example"
+    url: "https://threejs.org/examples/webgl_geometry_cube.html"
+  - index: 99
+    name: "Wasm-demo"
+    url: "https://wasmbyexample.dev/examples/hello-world/hello-world.assemblyscript.en-us.html"
+function_external_sites:
+  - index: 0
+    name: "example.com"
+    url: "https://example.com/"
+  - index: 1
+    name: "httpbin-html"
+    url: "https://httpbin.org/html"
+  - index: 2
+    name: "httpbin-form"
+    url: "https://httpbin.org/forms/post"
+  - index: 3
+    name: "the-internet-login"
+    url: "https://the-internet.herokuapp.com/login"
+  - index: 4
+    name: "the-internet-checkboxes"
+    url: "https://the-internet.herokuapp.com/checkboxes"
+  - index: 5
+    name: "the-internet-dropdown"
+    url: "https://the-internet.herokuapp.com/dropdown"
+  - index: 6
+    name: "the-internet-upload"
+    url: "https://the-internet.herokuapp.com/upload"
+  - index: 7
+    name: "the-internet-download"
+    url: "https://the-internet.herokuapp.com/download"
+  - index: 8
+    name: "the-internet-dynamic"
+    url: "https://the-internet.herokuapp.com/dynamic_loading/1"
+  - index: 9
+    name: "the-internet-infinite"
+    url: "https://the-internet.herokuapp.com/infinite_scroll"
+  - index: 10
+    name: "the-internet-dragdrop"
+    url: "https://the-internet.herokuapp.com/drag_and_drop"
+  - index: 11
+    name: "the-internet-hovers"
+    url: "https://the-internet.herokuapp.com/hovers"
+  - index: 12
+    name: "the-internet-alerts"
+    url: "https://the-internet.herokuapp.com/javascript_alerts"
+  - index: 13
+    name: "the-internet-frames"
+    url: "https://the-internet.herokuapp.com/nested_frames"
+  - index: 14
+    name: "the-internet-tables"
+    url: "https://the-internet.herokuapp.com/tables"
+  - index: 15
+    name: "reCAPTCHA-demo"
+    url: "https://www.google.com/recaptcha/api2/demo"
+  - index: 16
+    name: "hCaptcha-demo"
+    url: "https://accounts.hcaptcha.com/demo"
+  - index: 17
+    name: "Turnstile-demo"
+    url: "https://demo.turnstile.workers.dev/"
+  - index: 18
+    name: "pdf.js-demo"
+    url: "https://mozilla.github.io/pdf.js/web/viewer.html"
+  - index: 19
+    name: "WebGL-samples"
+    url: "https://webglsamples.org/aquarium/aquarium.html"
+  - index: 20
+    name: "three.js-example"
+    url: "https://threejs.org/examples/webgl_geometry_cube.html"
+  - index: 21
+    name: "Wasm-demo"
+    url: "https://wasmbyexample.dev/examples/hello-world/hello-world.assemblyscript.en-us.html"
+  - index: 22
+    name: "Speedometer"
+    url: "https://browserbench.org/Speedometer3.0/"
+  - index: 23
+    name: "JetStream"
+    url: "https://browserbench.org/JetStream2.2/"
+  - index: 24
+    name: "caniuse-grid"
+    url: "https://caniuse.com/css-grid"
+probes:
+  - name: "Tor"
+  - name: "FTP"
+  - name: "PDF"
+  - name: "Chrome comparison"

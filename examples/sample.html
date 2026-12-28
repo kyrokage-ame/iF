@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Illca Sample</title>
+<style>
+:root {
+  --ink: #1c2430;
+  --muted: #5b6b7f;
+  --accent: #7c3aed;
+  --accent-soft: #ede9fe;
+  --paper: #f6f7fb;
+  --card: #ffffff;
+}
+body {
+  margin: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-size: 16px;
+}
+.hero {
+  background-color: #241b3a;
+  color: #ffffff;
+  padding: 44px 40px 38px 40px;
+}
+.eyebrow {
+  color: #c4b5fd;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 0 0 10px 0;
+}
+h1 {
+  font-size: 42px;
+  margin: 0 0 12px 0;
+}
+.lede {
+  color: #d8d2ea;
+  font-size: 18px;
+  margin: 0;
+  width: 620px;
+}
+.wrap {
+  padding: 30px 40px 40px 40px;
+}
+h2 {
+  font-size: 24px;
+  margin: 0 0 8px 0;
+}
+.intro {
+  color: var(--muted);
+  margin: 0 0 22px 0;
+  width: 680px;
+}
+.cards {
+  display: flex;
+  gap: 18px;
+  margin: 0 0 26px 0;
+}
+.card {
+  background-color: var(--card);
+  border: 1px solid #e2e6ef;
+  padding: 20px;
+  width: 230px;
+}
+.badge {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 8px;
+}
+.card h3 {
+  font-size: 19px;
+  margin: 14px 0 8px 0;
+}
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0;
+}
+.panel {
+  background-color: #ffffff;
+  border: 1px solid #e2e6ef;
+  padding: 22px;
+  margin: 0 0 26px 0;
+}
+.panel p {
+  margin: 0 0 16px 0;
+  color: var(--muted);
+}
+.button {
+  background-color: var(--accent);
+  color: #ffffff;
+  font-weight: bold;
+  padding: 11px 22px;
+  display: inline-block;
+}
+.button-secondary {
+  background-color: #eef1f6;
+  color: var(--ink);
+  font-weight: bold;
+  padding: 11px 22px;
+  display: inline-block;
+}
+.footer {
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+  margin: 8px 0 0 0;
+}
+@media (max-width: 700px) {
+  .cards { flex-direction: column; }
+  h1 { font-size: 32px; }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <p class="eyebrow">IF ENGINE</p>
+  <h1>A tiny browser, built from scratch</h1>
+  <p class="lede">HTML, CSS, layout and painting in Zig with no external libraries at all.</p>
+</header>
+<main class="wrap">
+  <h2>What is inside</h2>
+  <p class="intro">Every stage of the pipeline is hand-written: the parser builds a DOM, the cascade resolves styles, layout produces a display list, and a software rasterizer paints it pixel by pixel.</p>
+  <section class="cards">
+    <article class="card">
+      <span class="badge">PARSING</span>
+      <h3>HTML and DOM</h3>
+      <p>Tokenizer, tree construction, entities, void and raw-text elements, plus querySelector with real selector matching.</p>
+    </article>
+    <article class="card">
+      <span class="badge">STYLING</span>
+      <h3>CSS cascade</h3>
+      <p>Specificity, inheritance, custom properties with var(), media queries and a built-in user-agent stylesheet.</p>
+    </article>
+    <article class="card">
+      <span class="badge">PAINTING</span>
+      <h3>Layout and raster</h3>
+      <p>Block flow, inline wrapping, flex rows and columns, absolute positioning and a 5x7 bitmap font.</p>
+    </article>
+  </section>
+  <section class="panel">
+    <h2>Try it</h2>
+    <p>This page uses no external resources. The stylesheet lives in a style element, colors come from custom properties, and the three cards above are laid out with flexbox.</p>
+    <span class="button">Get started</span>
+    <span class="button-secondary">Read the docs</span>
+  </section>
+  <p class="footer">Illca 0.1.0 - rendered by its own engine</p>
+</main>
+</body>
+</html>

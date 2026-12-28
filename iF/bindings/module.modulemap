@@ -1,0 +1,9 @@
+// Swift/clang module for the iF C ABI. Compile IFCore.swift with
+// this directory on the module search path and dist/ on the
+// library search path, e.g.:
+//   swiftc -I iF/bindings -L dist -lifcore IFCore.swift main.swift
+module CIfCore {
+    header "ifcore.h"
+    link "ifcore"
+    export *
+}

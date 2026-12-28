@@ -1,0 +1,10 @@
+# iF arbitrary-combination matrix pool: one definition for
+# `ifcm verify` (embedded) and scripts/prepare-combo-matrix.sh.
+# Format: <capability> <path relative to project root>
+# The pool must be dependency-closed: every requires of a pool
+# part must be provided by another pool part.
+abi iF/abi.zig
+illca iF/illca/illca.zig
+fin iF/Fin/fin.zig
+template iF/template.zig
+api iF/api.zig
